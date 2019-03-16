@@ -1,0 +1,19 @@
+For how to edit the plugins' configuration files, please refer to their according wiki pages.
+
+Commandline argument value: `screen` / `tmux`
+
+Should match the window manager used for the server's backend shell. Should be the first argument.
+
+Configuration file: `updater.conf`
+## Options
+| Option       | Value                                                        |
+| ------------ | ------------------------------------------------------------ |
+| STEAMCMD_BIN | Path of the `steamcmd` executable. if it was installed via package manager, `steamcmd` should be sufficient. |
+| LOGIN        | Login credentials for SteamCMD. Usually `anonymous` for anonymous login; `<Username> <Password>` when credentials are necessary. (A dedicated account for this purpose is recommended.) |
+
+## Configuration file example
+In this example, SteamCMD is manually installed under `~/steamcmd`, and the server to be updated does not require login.
+<pre>
+STEAMCMD_BIN=~/steamcmd/steamcmd.sh
+LOGIN=anonymous
+</pre>

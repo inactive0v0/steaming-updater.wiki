@@ -1,4 +1,6 @@
-# 饥荒联机版插件
+# 单服务端插件(Deprecated)
+一台云服运行单个服务端时可用
+
 参数： `dstds`
 
 配置文件： `plugins/dstds.conf`
@@ -26,3 +28,12 @@ CLUSTER=MyDediServer
 SHARD=Master
 SERVER_LOG="$HOME/.klei/DoNotStarveTogether/$CLUSTER/$SHARD/server_log.txt" 
 </pre>
+
+# 多服务端插件
+一台云服运行一个或多个服务端时可用
+
+参数： `dstds-multi`
+
+配置文件： `plugins/dstds-multi.conf`
+`plugins/dstds-multi.*.conf` 符合格式的文件都会被读取
+

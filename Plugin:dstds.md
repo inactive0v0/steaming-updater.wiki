@@ -1,6 +1,8 @@
-# Plugin for Don't Starve Together Dedicated Server
+# Plugin for running a single server (Deprecated)
 
-Argument value: `dstds`
+Suitable for running only a single server on one host.
+
+Positional argument value: `dstds`
 
 This should be for the second argument.
 
@@ -29,3 +31,12 @@ CLUSTER=MyDediServer
 SHARD=Master
 SERVER_LOG="$HOME/.klei/DoNotStarveTogether/$CLUSTER/$SHARD/server_log.txt" 
 </pre>
+
+# Plugin for running multiple servers
+
+Suitable for running multiple servers on one host.
+
+Positional argument value: `dstds-multi`
+
+Configuration files: Matching files of `plugins/dstds-multi.conf`
+`plugins/dstds-multi@*.conf` will be read.

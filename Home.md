@@ -1,8 +1,8 @@
 [中文版本](https://github.com/inactive-virus/steaming-updater/wiki/%E9%A6%96%E9%A1%B5) 
 
-For how to edit the plugins' configuration files, please refer to their according wiki pages.
+For how to edit the plugins' configuration files, please refer to their corresponding wiki pages.
 
-Commandline argument value: `screen` / `tmux`
+Positional argument value: `screen` / `tmux`
 
 Should match the window manager used for the server's backend shell. Should be the first argument.
 
